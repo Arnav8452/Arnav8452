@@ -25,7 +25,7 @@
 
 - **Role:** Builder — AI & Data Systems
 - **Education:** BITS Pilani, Goa → University at Buffalo (2+2) · B.E. EEE
-- **Building:** [Atom](https://github.com/Arnav8452/atom) (open-source mascot for Google Antigravity) · Closr
+- **Building:** [Atom](https://github.com/Arnav8452/atom) (open-source mascot for Google Antigravity) · [Reflect](https://reflectingwithin.com) (self-reflection app with Bumble, its companion; in testing)
 - **Focus:** Agents · Orchestration · Inference cost · Workflows
 - **Mantra:** *Build things that save you money, compute, and time.*
 - Creative problem solving under resource constraints
