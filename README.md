@@ -37,7 +37,7 @@
 ### [⚛️ Atom — Pixel Mascot for Google Antigravity](https://github.com/Arnav8452/atom)
 <img src="https://img.shields.io/badge/Python-stdlib--only-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Chrome_DevTools_Protocol-4285F4?style=flat-square&logo=googlechrome&logoColor=white"/> <a href="https://github.com/Arnav8452/atom/stargazers"><img src="https://img.shields.io/github/stars/Arnav8452/atom?style=flat-square&logo=github&label=stars"/></a> <a href="https://arnav8452.github.io/atom/"><img src="https://img.shields.io/badge/Website-00C853?style=flat-square&logo=githubpages&logoColor=white"/></a>
 
-<img src="https://raw.githubusercontent.com/Arnav8452/atom/main/assets/moodboard.gif" alt="Atom's animated states" width="560"/>
+<a href="https://github.com/Arnav8452/atom"><img src="https://raw.githubusercontent.com/Arnav8452/atom/main/site/og-image.png" alt="Atom: a pixel mascot that lives on your agent's prompt bar, for Google Antigravity app and CLI" width="640"/></a>
 
 > Open-source, zero-dependency pixel companion that sits on the prompt bar of the **Antigravity desktop app** and the `agy` CLI, reacting in real time to what the agent is doing: **19 animated states**, sustained moods, a live view of agent swarms, and per-model **quota sleep** that wakes Atom when the limit resets. Agent hooks write local state files; a launcher attaches over `--remote-debugging-pipe` (no open DevTools port) and renders a Shadow DOM `<canvas>` at 60fps, with swappable skins in Atom Lab. 100% Python stdlib, local-only with zero telemetry, on Linux, macOS and Windows, with community contributors and skins.
 
