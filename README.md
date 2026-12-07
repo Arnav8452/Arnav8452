@@ -14,8 +14,8 @@
   <a href="mailto:arnavchandra911@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://closr-app-psi.vercel.app/">
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <a href="https://arnav8452.github.io/Resume/">
+    <img src="https://img.shields.io/badge/Resume-4F46E5?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/>
   </a>
 </div>
 
@@ -23,10 +23,10 @@
 
 ## About Me
 
-- **Role:** Builder AI & Data Systems
+- **Role:** Builder — AI & Data Systems
 - **Education:** BITS Pilani, Goa → University at Buffalo (2+2) · B.E. EEE
-- **Building:** Closr
-- **Focus:** Agents · Orchestration · Inference cost · Workflows 
+- **Building:** [Atom](https://github.com/Arnav8452/atom) (open-source mascot for Google Antigravity) · Closr
+- **Focus:** Agents · Orchestration · Inference cost · Workflows
 - **Mantra:** *Build things that save you money, compute, and time.*
 - Creative problem solving under resource constraints
 
@@ -41,8 +41,8 @@
 
 > Open-source, zero-dependency pixel companion that sits on the prompt bar of the **Antigravity desktop app** and the `agy` CLI, reacting in real time to what the agent is doing: **19 animated states**, sustained moods, a live view of agent swarms, and per-model **quota sleep** that wakes Atom when the limit resets. Agent hooks write local state files; a launcher attaches over `--remote-debugging-pipe` (no open DevTools port) and renders a Shadow DOM `<canvas>` at 60fps, with swappable skins in Atom Lab. 100% Python stdlib, local-only with zero telemetry, on Linux, macOS and Windows, with community contributors and skins.
 
-### [💸 Freeloader — AI Inference Resilience Gateway](https://github.com/Arnav8452/freeloader)
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/> <a href="https://www.npmjs.com/package/@freeloaderapi/core"><img src="https://img.shields.io/badge/npm-%40freeloaderapi-CB3837?style=flat-square&logo=npm&logoColor=white"/></a>
+### [💸 Freeloader — AI Inference Resilience Gateway](https://github.com/Arnav8452/Freeloader)
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white"/> <a href="https://www.npmjs.com/package/@freeloaderapi/core"><img src="https://img.shields.io/badge/npm-%40freeloaderapi-CB3837?style=flat-square&logo=npm&logoColor=white"/></a> <a href="https://github.com/Arnav8452/Freeloader/stargazers"><img src="https://img.shields.io/github/stars/Arnav8452/Freeloader?style=flat-square&logo=github&label=stars"/></a>
 
 > Production-grade, OpenAI-compatible AI gateway engineered to load-balance LLM requests across free-tier providers (Gemini, Groq, Cerebras). Built as an inference resilience layer featuring **Redis-backed distributed circuit breakers**, dynamic model virtualization, token accounting, and SHA-256 request caching to maximize $0 inference. Architected in a `pnpm` monorepo using Turborepo and published directly to the public **npm registry** as an open-source infrastructure package.
 
@@ -53,6 +53,7 @@
 
 ### [🛠️ Closr — Verified Creator Portfolio Builder](https://github.com/Arnav8452/Portfolio_builder_for_closr)
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Ollama-7C3AED?style=flat-square"/> <a href="https://portfolio-builder-for-closr-web.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C853?style=flat-square&logo=vercel&logoColor=white"/></a>
+
 > Identity verification pipeline for the creator economy that proves platform ownership without requiring credentials. Engineered a **4-layer verification architecture** — OAuth root-node proof, secondary-link ingestion, queue-based scraping, and local LLM structured analysis — to produce tamper-resistant creator profiles backed by crawl-verified metrics rather than self-reported data. Built as a full-stack monorepo with a Next.js frontend, Supabase database contracts, public profile pages, and a background worker pipeline for async scraping and analysis queues.
 
 ### [🔍 Entity Resolution OSINT Platform](https://github.com/Arnav8452/entity_resolution_graph_osint)
@@ -65,15 +66,23 @@
 
 > Secure event ticketing ecosystem that eliminates fraud using **TOTP (Time-based One-Time Password)** entry mechanisms with 30-second refresh cycles. Implements resale intelligence and smart-contract royalties to track and verify all legitimate ticket transfers. Live on Vercel.
 
+### More Projects
+
+| Project | What it is |
+|---|---|
+| [📨 OpenClaw Instagram Outreach Agent](https://github.com/Arnav8452/automated-insta-dm-outreach-agent-openclaw) | Autonomous OpenClaw agent for Instagram DM outreach and budget negotiation: local Playwright automation, a PostgreSQL state machine and Redis rate-limiting, without Meta APIs. |
+| [📈 NSE Retail Edge Research](https://github.com/Arnav8452/nse-retail-edge-research) | An ongoing log of pre-registered empirical tests, event-driven strategies and measurement lessons on Indian market (NSE) data. |
+| [🛰️ Shadow Scanner](https://github.com/Arnav8452/Shadow_Scanner) | A model that runs live on real market data and logs what it would have done, without sending orders. |
+
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**AI / Data:** ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/-Anthropic-CC785C?style=flat-square) ![Neo4j](https://img.shields.io/badge/-Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+**AI / Data:** ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/-Anthropic-CC785C?style=flat-square&logo=anthropic&logoColor=white) ![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Neo4j](https://img.shields.io/badge/-Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
-**Infra / Deployment:** ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Infra / Deployment:** ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
@@ -88,8 +97,7 @@
   
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=Arnav8452&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arnav8452&theme=github-dark-blue&hide_border=true&count_private=true&date_format=M%20j%5B%2C%5D%20Y" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arnav8452&theme=github-dark-blue&hide_border=true&count_private=true&date_format=M%20j%5B%2C%5D%20Y" width="60%" alt="GitHub streak" />
   
   <br/><br/>
   
